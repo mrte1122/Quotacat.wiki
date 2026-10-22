@@ -1,5 +1,3 @@
-# Installation
-
 Quotacat runs on **macOS 14 (Sonoma) or later**, on both Apple silicon and Intel Macs.
 
 ## Option 1: Download

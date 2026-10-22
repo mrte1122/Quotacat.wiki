@@ -1,5 +1,3 @@
-# Updates
-
 Quotacat keeps itself up to date. You don't need Homebrew or the App Store for that.
 
 ## How it works

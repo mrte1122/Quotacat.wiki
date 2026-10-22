@@ -1,5 +1,3 @@
-# Quotas and Rate Limits
-
 The **Quotas** tab is the heart of Quotacat. Every card shows how much you've used, when it resets, and where you're heading.
 
 ## What each card shows

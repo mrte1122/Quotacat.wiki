@@ -1,5 +1,3 @@
-# Menu Bar and Appearance
-
 ## The menu-bar icon
 
 The menu-bar icon shows a small meter for each metric you choose, followed by activity badges:

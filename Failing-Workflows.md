@@ -1,5 +1,3 @@
-# Failing Workflows
-
 The **Actions** tab lists GitHub Actions workflows that are **currently failing** on each watched repository's **default branch** (usually `main`).
 
 ## What counts as failing

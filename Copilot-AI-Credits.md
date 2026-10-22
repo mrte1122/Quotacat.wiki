@@ -1,5 +1,3 @@
-# Copilot AI Credits
-
 On **June 1, 2026**, GitHub moved Copilot to **usage-based billing**. Instead of a number of premium requests, each plan now includes a monthly allowance of **AI Credits**. Credits are measured in dollars and spent per token, at each model's price.
 
 | Plan | Included AI Credits / month |

@@ -1,5 +1,3 @@
-# Notifications
-
 Quotacat uses standard macOS notifications. The first time it needs to send one, macOS asks for permission. You can manage this later in **System Settings → Notifications → Quotacat**.
 
 ## Every notification Quotacat sends

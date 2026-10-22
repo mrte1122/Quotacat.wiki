@@ -1,5 +1,3 @@
-# Troubleshooting
-
 When reporting a problem, the most useful thing to include is the output of:
 
 ```bash

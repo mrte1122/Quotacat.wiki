@@ -1,5 +1,3 @@
-# Signing In
-
 Quotacat needs a GitHub token to read your usage. There are three ways to provide one, and you only need one of them.
 
 | Method | Best for | Billing data |

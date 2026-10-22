@@ -1,5 +1,3 @@
-# Actions Minutes and Budgets
-
 ## How GitHub counts Actions minutes
 
 Your plan includes a monthly allowance of **standard Linux minutes** for **private** repositories:

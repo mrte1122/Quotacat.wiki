@@ -1,5 +1,3 @@
-# Settings Reference
-
 Open Settings from the popover footer (**Settings…**). Defaults are shown in *italics*.
 
 ## General

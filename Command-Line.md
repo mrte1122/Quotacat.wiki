@@ -1,5 +1,3 @@
-# Command Line
-
 The Quotacat app binary also has a few command-line modes, which are handy for scripting, debugging, and bug reports. They don't affect the running menu-bar app.
 
 ```bash

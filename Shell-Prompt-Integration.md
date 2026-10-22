@@ -1,5 +1,3 @@
-# Shell Prompt Integration
-
 Each time Quotacat refreshes, it writes a small JSON file. Your shell can read that file, so your prompt can show usage without making any API calls.
 
 **File:** `~/Library/Application Support/Quotacat/usage.json`

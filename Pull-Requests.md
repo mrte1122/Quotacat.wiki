@@ -1,5 +1,3 @@
-# Pull Requests
-
 The **Pull requests** tab shows two lists:
 
 | List | What's in it |

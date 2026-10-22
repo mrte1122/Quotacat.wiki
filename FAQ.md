@@ -1,5 +1,3 @@
-# FAQ
-
 ### Is Quotacat free?
 Yes. It's free and open source under the MIT license. If it saves you a surprise bill, you can [buy the developer a coffee](https://ko-fi.com/mrte90), but there's no paid version.
 

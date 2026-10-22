@@ -1,5 +1,3 @@
-# Building from Source
-
 ## Requirements
 
 - macOS 14 or later

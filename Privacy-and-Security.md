@@ -1,5 +1,3 @@
-# Privacy and Security
-
 ## What Quotacat sends, and where
 
 | Request | Goes to | Carries your token? |

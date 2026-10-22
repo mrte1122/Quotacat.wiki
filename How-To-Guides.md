@@ -1,5 +1,3 @@
-# How-To Guides
-
 - [Set up an Actions budget](#set-up-an-actions-budget)
 - [Use fewer macOS minutes](#use-fewer-macos-minutes)
 - [Watch specific repositories for failing workflows](#watch-specific-repositories-for-failing-workflows)
