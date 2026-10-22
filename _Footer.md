@@ -1,0 +1,1 @@
+[Quotacat](https://github.com/mrte1122/Quotacat) is free and open source (MIT) · [Report a bug](https://github.com/mrte1122/Quotacat/issues/new/choose) · [Ask a question](https://github.com/mrte1122/Quotacat/discussions/categories/q-a) · [☕ Ko-fi](https://ko-fi.com/mrte90) · Not affiliated with GitHub, Inc.
