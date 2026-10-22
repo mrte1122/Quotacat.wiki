@@ -11,6 +11,7 @@ Open Settings from the popover footer (**Settings…**). Defaults are shown in *
 | **Check for Updates** / **Install X.Y.Z** | | Checks GitHub now, or installs an available update |
 | **Check for updates automatically (daily)** | *On* | See [Updates](Updates) |
 | **Source on GitHub** / **Buy me a coffee** | | Links |
+| **Feedback** | | **Report a Bug…** (pre-filled GitHub form), **Suggest a Feature…**, **Copy Diagnostics** |
 
 ## Activity
 

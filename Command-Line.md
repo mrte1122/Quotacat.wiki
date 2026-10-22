@@ -6,7 +6,7 @@ Q=/Applications/Quotacat.app/Contents/MacOS/Quotacat
 
 | Command | What it does |
 |---|---|
-| `$Q --once` | Fetches everything once and prints a summary: account, credential, scopes, every metric with its pace, your budget, pull requests, and failing workflows. It **never prints your token**. This is the best thing to attach to a bug report. |
+| `$Q --once` | Fetches everything once and prints a summary: app and macOS versions, account, credential, scopes, every metric with its pace, your budget, pull requests, and failing workflows. It **never prints your token**. It's the same summary as **Feedback → Copy Diagnostics** in the app. |
 | `$Q --sign-in` | Runs [Sign in with GitHub](Signing-In) in the terminal: prints a code, waits for you to approve it, then confirms the account. |
 | `$Q --check-update` | Prints the installed and latest versions, and whether updates can install from where the app lives |
 | `$Q --update` | Downloads, verifies, and installs the latest release (no restart) |

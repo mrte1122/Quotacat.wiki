@@ -54,7 +54,7 @@ scripts/
 ## Handy for development
 
 - **Screenshots:** `--snapshot DIR --demo` renders every tab and menu-bar style with sample data, which is how the README images are made.
-- **Demo mode:** launch with `open -n build/Quotacat.app --args --demo` to run the menu-bar app with sample data, no network calls, and no notifications. This is good for screen recordings. *(Not yet in a released version.)*
+- **Demo mode:** launch with `open -n build/Quotacat.app --args --demo` to run the menu-bar app with sample data, no network calls, and no notifications. This is good for screen recordings.
 - **Converting a recording to a GIF:** `swift scripts/make-gif.swift in.mov out.gif [start] [end] [fps] [width] [crop]`
 
 ## Contributing

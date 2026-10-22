@@ -55,4 +55,4 @@ Prefer gauges? Turn on **Settings → Appearance → Popover → Radial meters i
 
 ## Refreshing
 
-Quotacat refreshes every **60 seconds** by default. You can set anything from 10 seconds to 5 minutes in **Settings → General → Refresh interval**. It also refreshes right after your Mac wakes up and when the network comes back. Click **↻** in the popover to refresh immediately.
+Quotacat refreshes every **60 seconds** by default. You can set anything from 10 seconds to 5 minutes in **Settings → General → Refresh interval**. Rate limits update on every refresh. Billing data (Actions and Copilot) updates every 10 minutes, since GitHub itself only updates it a few times a day. It also refreshes right after your Mac wakes up and when the network comes back. Click **↻** in the popover to refresh immediately.

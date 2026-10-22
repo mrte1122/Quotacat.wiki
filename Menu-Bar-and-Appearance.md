@@ -47,4 +47,4 @@ With **Pace-aware meter colors** on (the default), meters show where you're *hea
 - **Tabs:** **Quotas**, **Pull requests (N)**, and **Actions (N)**. The counts show what needs attention. If you turn off pull requests or Actions in Settings, their tabs disappear.
 - **Radial meters:** **Settings → Appearance → Popover → Radial meters instead of bars**.
 - **Theme:** **Settings → Appearance → Theme** offers **System** (the default, following your Mac), **Light**, or **Dark** for the popover and Settings window. The menu-bar icon always matches the menu bar.
-- **Footer:** **Settings…**, **Billing** (opens GitHub's billing page), **♥** (the developer's [Ko-fi](https://ko-fi.com/mrte90)), and **Quit**.
+- **Footer:** **Settings…**, **Billing** (opens GitHub's billing page), **Feedback** (Report a Bug…, Suggest a Feature…, Copy Diagnostics), **♥** (the developer's [Ko-fi](https://ko-fi.com/mrte90)), and **Quit**.

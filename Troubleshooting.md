@@ -1,10 +1,10 @@
-When reporting a problem, the most useful thing to include is the output of:
+**The easiest way to report a problem:** click **Feedback → Report a Bug…** in the popover footer, or **Settings → General → Feedback**. It opens GitHub's bug form with your Quotacat version, macOS version, and **diagnostics** already filled in. Diagnostics are a summary of what Quotacat sees: account, credential, scopes, every metric, and any errors. They never include your token. Review the form before you submit it.
+
+**Feedback → Copy Diagnostics** copies the same summary to your clipboard, and the Terminal equivalent is:
 
 ```bash
 /Applications/Quotacat.app/Contents/MacOS/Quotacat --once
 ```
-
-It prints what Quotacat sees: your account, credential, scopes, every metric, and any errors. It never prints your token. Review it before posting publicly.
 
 ---
 
@@ -80,8 +80,8 @@ Turn **Settings → General → Launch at login** off and on again, then check t
 This can happen once after an update if you saved a personal access token. Click **Always Allow**. Sign in with GitHub and GitHub CLI logins aren't affected.
 
 ### It's using a lot of my rate limit
-Each refresh makes about 4 REST requests. If you also run scripts or other tools against the API, raise **Settings → General → Refresh interval**. See the [FAQ](FAQ#how-much-of-my-api-rate-limit-does-it-use).
+From 1.7.1, Quotacat uses about 30 REST requests an hour, whatever the refresh interval. If your usage is much higher, check for other tools or scripts using the same token. Before 1.7.1 it was about 4 requests per refresh, so update if you're on an older version. See the [FAQ](FAQ#how-much-of-my-api-rate-limit-does-it-use).
 
 ---
 
-Still stuck? [Ask in Q&A](https://github.com/mrte1122/Quotacat/discussions/categories/q-a) or [open a bug report](https://github.com/mrte1122/Quotacat/issues/new/choose).
+Still stuck? [Ask in Q&A](https://github.com/mrte1122/Quotacat/discussions/categories/q-a), or use **Feedback → Report a Bug…** in the app.

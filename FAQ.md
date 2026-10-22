@@ -29,7 +29,11 @@ Not yet. Quotacat reads your **personal** account's billing. Pull requests and f
 No. It talks to github.com only.
 
 ### How much of my API rate limit does it use?
-Each refresh makes about 4 REST requests, mostly billing reports. The rate-limit check itself is free. At the default 60-second interval, that's roughly **240 of your 5,000 requests per hour**. Pull requests use about 1 GraphQL point every 2 minutes. Workflow checks are mostly free, because unchanged repositories return "304 Not Modified".
+Very little: about **30 of your 5,000 REST requests per hour**, whatever the refresh interval (from version 1.7.1).
+- **Free:** the rate-limit check that runs on every refresh doesn't count.
+- **Every 10 minutes, or when you click ↻:** your account and the billing reports, which GitHub only updates a few times a day anyway.
+- **About 1 GraphQL point every 2 minutes:** pull requests.
+- **Mostly free:** workflow checks, because unchanged repositories return "304 Not Modified".
 
 ### How often does billing data update?
 GitHub updates billing usage a few times a day, not in real time, so Actions and Copilot numbers can lag a little behind your actual runs.
@@ -47,4 +51,4 @@ Quotacat checks once a day and offers an **Update** button. Updates are cryptogr
 Yes. Quotacat was built with the help of Claude, which is why some commits list it as a co-author. The design, testing against real billing data, and releases are by the developer, and every line of code is open for review.
 
 ### How do I report a bug or request a feature?
-Bugs: [open a bug report](https://github.com/mrte1122/Quotacat/issues/new/choose). Ideas and questions: [Discussions](https://github.com/mrte1122/Quotacat/discussions).
+In the app, click **Feedback** in the popover footer: **Report a Bug…** opens GitHub's bug form with your version and diagnostics filled in, and **Suggest a Feature…** opens a new Idea. You can also go directly to [Issues](https://github.com/mrte1122/Quotacat/issues/new/choose) or [Discussions](https://github.com/mrte1122/Quotacat/discussions).
