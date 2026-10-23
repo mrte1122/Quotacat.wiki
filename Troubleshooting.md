@@ -61,7 +61,15 @@ By default, only repositories pushed in the last 30 days are watched (up to 20).
 
 <a id="move-quotacat-to-applications-banner"></a>
 ### "Move Quotacat to Applications" banner
-macOS is running a temporary read-only copy because the app was opened from the folder it was downloaded to. Quit Quotacat, drag it from Downloads into **Applications**, and open it from there.
+macOS is running a temporary read-only copy, because the app was opened from the folder it was downloaded to. Drag Quotacat from Downloads into **Applications**. The banner then changes to **Quotacat is in Applications now**. Click **Relaunch from Applications**, which quits the temporary copy and opens the real one.
+
+If you move the app while it's running, opening it again from Applications just brings back the running temporary copy. That's why the relaunch button exists. If you're on a version before 1.7.2, quit Quotacat first, then open it from Applications.
+
+### Standard (non-admin) Mac accounts
+A standard account can't change the **Applications** folder itself, but it can update a Quotacat.app it installed there. From 1.7.2, updates replace the app's contents in place, so they work normally without a banner. On 1.7.1 or earlier, a standard account shows the banner wrongly and can't update itself: [download the latest release](https://github.com/mrte1122/Quotacat/releases/latest/download/Quotacat.zip) once and replace the app.
+
+### The Actions meter is full on one Mac account but not another
+Settings, including your Actions budget, are stored **per macOS user**. GitHub doesn't share personal budgets through its API, so each account needs it entered once in **Settings → Quotas → Actions budget**. When included minutes are used up and no budget is set, the Actions card says so.
 
 ### An update failed
 The installed version is left untouched. Usually this means the app isn't in Applications (see above), or the download was interrupted. Try again from **Settings → General → Check for Updates**, or download the latest release manually.

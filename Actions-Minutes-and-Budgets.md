@@ -60,6 +60,8 @@ Projected $8.40 of $20.00 by reset
 
 Before your included minutes run out, the card shows a quiet reminder of what comes next, such as *"Then a $20.00 budget; Actions stops when it runs out."*
 
+If your included minutes are used up and **no budget is set**, the card shows a full bar and explains how to add your budget to see your runway. Settings are per macOS user, so each account on your Mac needs the budget entered once.
+
 ## Related
 
 - [How to set up an Actions budget](How-To-Guides#set-up-an-actions-budget)

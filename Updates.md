@@ -21,6 +21,10 @@ From Terminal:
 /Applications/Quotacat.app/Contents/MacOS/Quotacat --update         # download, verify, install
 ```
 
+## Standard (non-admin) accounts
+
+A standard account can't change the Applications folder, but it can update a Quotacat.app it installed there. Quotacat then replaces the app's contents instead of the whole app (from 1.7.2).
+
 ## Updates need the app in Applications
 
 If the app runs from the folder it was downloaded to, macOS runs a read-only copy, and updates can't install there. Quotacat shows a **Move Quotacat to Applications** banner and offers a manual **Download** link instead. See [Troubleshooting](Troubleshooting#move-quotacat-to-applications-banner).
