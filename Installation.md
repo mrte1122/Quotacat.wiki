@@ -12,8 +12,11 @@ Quotacat runs on **macOS 14 (Sonoma) or later**, on both Apple silicon and Intel
 ## Option 2: Homebrew
 
 ```bash
+brew trust mrte1122/tap
 brew install --cask mrte1122/tap/quotacat
 ```
+
+Recent Homebrew versions only load casks from third-party taps you've trusted, so the first line is needed once. Without it, Homebrew stops with "Refusing to load cask … from untrusted tap".
 
 The cask lives in [mrte1122/homebrew-tap](https://github.com/mrte1122/homebrew-tap) and is updated with every release. Quotacat also updates itself, so you don't need to run `brew upgrade` for it.
 
